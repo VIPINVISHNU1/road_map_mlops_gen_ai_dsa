@@ -1,0 +1,4 @@
+Week,Day,FocusArea,Topic,ResourceTitle,ResourceURL,Practice/Project,EstHours,Outcome,Notes,Status
+1,1,DSA,Sliding Window + Arrays/Strings,"Sliding Window Algorithm EXPLAINED (NeetCode)",https://www.youtube.com/watch?v=MK-NZ4hN7rs,"LeetCode: 5 easy sliding-window/string problems",3,"Refreshed pattern; 5 problems solved","Write down template; note edge cases",TODO
+1,2,ML,EDA with Pandas (refresh),"Pandas - Data Analysis with Python - Full Course (freeCodeCamp)",https://www.youtube.com/watch?v=vmEHCJofslg,"Create EDA notebook on a small CSV (5–8 plots, insights)",3,"EDA notebook + summary section","Skim sections you know; focus on groupby/merge/time series if relevant",TODO
+1,3,MLOps,Git/GitHub + basic CI,"Git and GitHub for Beginners - Crash Course (freeCodeCamp)",https://www.youtube.com/watch?v=RGOj5yH7evk,"Init repo, add pre-commit (black/ruff), pytest; set up GitHub Actions (lint+tests)",3,"Repo hygiene + CI passing","Add Makefile targets: format, test, run",TODO
