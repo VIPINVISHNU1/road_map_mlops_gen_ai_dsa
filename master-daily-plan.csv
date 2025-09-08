@@ -1,4 +1,151 @@
-Week,Day,FocusArea,Topic,ResourceTitle,ResourceURL,Practice/Project,EstHours,Outcome,Notes,Status
-1,1,DSA,Sliding Window + Arrays/Strings,"Sliding Window Algorithm EXPLAINED (NeetCode)",https://www.youtube.com/watch?v=MK-NZ4hN7rs,"LeetCode: 5 easy sliding-window/string problems",3,"Refreshed pattern; 5 problems solved","Write down template; note edge cases",TODO
-1,2,ML,EDA with Pandas (refresh),"Pandas - Data Analysis with Python - Full Course (freeCodeCamp)",https://www.youtube.com/watch?v=vmEHCJofslg,"Create EDA notebook on a small CSV (5–8 plots, insights)",3,"EDA notebook + summary section","Skim sections you know; focus on groupby/merge/time series if relevant",TODO
-1,3,MLOps,Git/GitHub + basic CI,"Git and GitHub for Beginners - Crash Course (freeCodeCamp)",https://www.youtube.com/watch?v=RGOj5yH7evk,"Init repo, add pre-commit (black/ruff), pytest; set up GitHub Actions (lint+tests)",3,"Repo hygiene + CI passing","Add Makefile targets: format, test, run",TODO
+Day,Topic,Research_Paper_Title,Paper_Link,Implementation_Task,Est_Hours,Status
+1,GenAI,Attention Is All You Need,https://arxiv.org/abs/1706.03762,Implement Transformer encoder from scratch,8,Pending
+2,MLOps,Hidden Technical Debt in Machine Learning Systems,https://papers.nips.cc/paper/5656,Set up CI/CD pipeline for ML model deployment,6,Pending
+3,DSA,Deep Residual Learning for Image Recognition,https://arxiv.org/abs/1512.03385,Implement ResNet architecture on CIFAR-10,8,Pending
+4,GenAI,Generative Adversarial Nets,https://arxiv.org/abs/1406.2661,Build and train GAN on MNIST dataset,10,Pending
+5,MLOps,TFX: A TensorFlow-Based Production-Scale ML Platform,https://dl.acm.org/doi/10.1145/3292500.3330718,Design end-to-end ML pipeline using TFX,12,Pending
+6,Deep Learning,Long Short-Term Memory,https://www.bioinf.jku.at/publications/older/2604.pdf,Implement LSTM for sequence prediction task,6,Pending
+7,NLP,BERT: Pre-training of Deep Bidirectional Transformers,https://arxiv.org/abs/1810.04805,Fine-tune BERT for sentiment analysis,8,Pending
+8,MLOps,MLflow: A Platform for Managing the ML Lifecycle,https://www.usenix.org/conference/osdi20/presentation/zaharia,Track experiments and models with MLflow,4,Pending
+9,DSA,XGBoost: A Scalable Tree Boosting System,https://arxiv.org/abs/1603.02754,Implement XGBoost on tabular dataset,6,Pending
+10,Computer Vision,Diffusion Models Beat GANs on Image Synthesis,https://arxiv.org/abs/2105.05233,Implement basic diffusion model for image generation,12,Pending
+11,GenAI,GPT-1: Improving Language Understanding by Generative Pre-Training,https://cdn.openai.com/research-covers/language-unsupervised/language_understanding_paper.pdf,Build mini-GPT from scratch,10,Pending
+12,MLOps,Kubeflow: Machine Learning Toolkit for Kubernetes,https://arxiv.org/abs/1904.02063,Deploy ML model using Kubeflow,8,Pending
+13,DSA,Random Forest,https://link.springer.com/article/10.1023/A:1010933404324,Implement Random Forest from scratch,6,Pending
+14,Deep Learning,Dropout: A Simple Way to Prevent Neural Networks from Overfitting,https://jmlr.org/papers/v15/srivastava14a.html,Implement and test dropout regularization,4,Pending
+15,NLP,Word2Vec: Efficient Estimation of Word Representations,https://arxiv.org/abs/1301.3781,Implement Word2Vec using skip-gram model,8,Pending
+16,GenAI,VAE: Auto-Encoding Variational Bayes,https://arxiv.org/abs/1312.6114,Build Variational Autoencoder for image generation,10,Pending
+17,MLOps,Docker for Machine Learning Deployment,https://www.docker.com/resources/what-container,Containerize ML model with Docker,6,Pending
+18,Computer Vision,YOLO: You Only Look Once Real-Time Object Detection,https://arxiv.org/abs/1506.02640,Implement YOLO object detection system,12,Pending
+19,DSA,Support Vector Machines,https://www.svms.org/classification/,Implement SVM with different kernels,6,Pending
+20,Deep Learning,Batch Normalization: Accelerating Deep Network Training,https://arxiv.org/abs/1502.03167,Implement batch normalization layer,4,Pending
+21,GenAI,GPT-2: Language Models are Unsupervised Multitask Learners,https://cdn.openai.com/better-language-models/language_models_are_unsupervised_multitask_learners.pdf,Fine-tune GPT-2 for text generation,10,Pending
+22,MLOps,Apache Airflow for ML Pipeline Orchestration,https://airflow.apache.org/docs/,Build ML workflow using Airflow,8,Pending
+23,NLP,Transformer-XL: Attentive Language Models Beyond a Fixed-Length Context,https://arxiv.org/abs/1901.02860,Implement Transformer-XL architecture,12,Pending
+24,Computer Vision,U-Net: Convolutional Networks for Biomedical Image Segmentation,https://arxiv.org/abs/1505.04597,Build U-Net for image segmentation,10,Pending
+25,DSA,Gradient Boosting Machines,https://statweb.stanford.edu/~jhf/ftp/trebst.pdf,Implement gradient boosting from scratch,8,Pending
+26,Deep Learning,Adam: A Method for Stochastic Optimization,https://arxiv.org/abs/1412.6980,Implement Adam optimizer,4,Pending
+27,GenAI,StyleGAN: A Style-Based Generator Architecture,https://arxiv.org/abs/1812.04948,Implement StyleGAN for face generation,14,Pending
+28,MLOps,Kubernetes for ML Model Deployment,https://kubernetes.io/docs/concepts/,Deploy ML model on Kubernetes cluster,10,Pending
+29,NLP,RoBERTa: A Robustly Optimized BERT Pretraining Approach,https://arxiv.org/abs/1907.11692,Compare RoBERTa vs BERT performance,8,Pending
+30,Computer Vision,EfficientNet: Rethinking Model Scaling for CNNs,https://arxiv.org/abs/1905.11946,Implement EfficientNet architecture,10,Pending
+31,DSA,LightGBM: A Highly Efficient Gradient Boosting Decision Tree,https://papers.nips.cc/paper/6907-lightgbm-a-highly-efficient-gradient-boosting-decision-tree,Compare LightGBM vs XGBoost performance,6,Pending
+32,Deep Learning,Residual Attention Network for Image Classification,https://arxiv.org/abs/1704.06904,Implement attention mechanisms in CNN,8,Pending
+33,GenAI,T5: Text-To-Text Transfer Transformer,https://arxiv.org/abs/1910.10683,Fine-tune T5 for text summarization,10,Pending
+34,MLOps,Feature Store for Machine Learning,https://www.tecton.ai/blog/what-is-a-feature-store/,Build feature store using Feast,12,Pending
+35,NLP,ELECTRA: Pre-training Text Encoders as Discriminators,https://arxiv.org/abs/2003.10555,Implement ELECTRA pre-training approach,12,Pending
+36,Computer Vision,Vision Transformer: An Image is Worth 16x16 Words,https://arxiv.org/abs/2010.11929,Implement Vision Transformer from scratch,12,Pending
+37,DSA,CatBoost: Unbiased Boosting with Categorical Features,https://arxiv.org/abs/1706.09516,Implement CatBoost on categorical dataset,6,Pending
+38,Deep Learning,Squeeze-and-Excitation Networks,https://arxiv.org/abs/1709.01507,Add SE blocks to existing CNN architecture,6,Pending
+39,GenAI,CLIP: Learning Transferable Visual Representations,https://arxiv.org/abs/2103.00020,Implement CLIP for image-text matching,12,Pending
+40,MLOps,ML Model Monitoring and Observability,https://www.evidentlyai.com/blog/ml-monitoring-do-dos-and-donts,Set up model monitoring dashboard,8,Pending
+41,NLP,DeBERTa: Decoding-enhanced BERT with Disentangled Attention,https://arxiv.org/abs/2006.03654,Compare DeBERTa with BERT variants,10,Pending
+42,Computer Vision,DETR: End-to-End Object Detection with Transformers,https://arxiv.org/abs/2005.12872,Implement DETR object detection,14,Pending
+43,DSA,Isolation Forest for Anomaly Detection,https://cs.nju.edu.cn/zhouzh/zhouzh.files/publication/icdm08b.pdf,Implement Isolation Forest algorithm,6,Pending
+44,Deep Learning,Group Normalization,https://arxiv.org/abs/1803.08494,Compare GroupNorm vs BatchNorm,4,Pending
+45,GenAI,DALL-E: Creating Images from Text,https://arxiv.org/abs/2102.12092,Build text-to-image generation model,16,Pending
+46,MLOps,A/B Testing for Machine Learning,https://dl.acm.org/doi/10.1145/3097983.3098043,Design A/B testing framework for ML,10,Pending
+47,NLP,GPT-3: Language Models are Few-Shot Learners,https://arxiv.org/abs/2005.14165,Implement few-shot learning with GPT,12,Pending
+48,Computer Vision,Swin Transformer: Hierarchical Vision Transformer,https://arxiv.org/abs/2103.14030,Implement Swin Transformer architecture,12,Pending
+49,DSA,Neural Collaborative Filtering,https://arxiv.org/abs/1708.05031,Build neural recommendation system,8,Pending
+50,Deep Learning,MobileNets: Efficient CNNs for Mobile Vision,https://arxiv.org/abs/1704.04861,Implement MobileNet for mobile deployment,8,Pending
+51,GenAI,BigGAN: Large Scale GAN Training for High Fidelity Image Synthesis,https://arxiv.org/abs/1809.11096,Scale up GAN training techniques,14,Pending
+52,MLOps,Data Drift Detection in Production,https://arxiv.org/abs/2012.07197,Implement data drift monitoring,8,Pending
+53,NLP,ALBERT: A Lite BERT for Self-supervised Learning,https://arxiv.org/abs/1909.11942,Compare ALBERT efficiency vs BERT,8,Pending
+54,Computer Vision,Mask R-CNN for Instance Segmentation,https://arxiv.org/abs/1703.06870,Implement Mask R-CNN architecture,14,Pending
+55,DSA,Deep Factorization Machines,https://arxiv.org/abs/1703.04247,Implement DeepFM for CTR prediction,8,Pending
+56,Deep Learning,Neural Architecture Search with Reinforcement Learning,https://arxiv.org/abs/1611.01578,Implement basic NAS algorithm,12,Pending
+57,GenAI,Flamingo: a Visual Language Model for Few-Shot Learning,https://arxiv.org/abs/2204.14198,Build multimodal few-shot learning model,16,Pending
+58,MLOps,ML Pipeline Versioning and Reproducibility,https://arxiv.org/abs/1810.13313,Implement ML pipeline versioning system,10,Pending
+59,NLP,XLNet: Generalized Autoregressive Pretraining,https://arxiv.org/abs/1906.08237,Implement XLNet architecture,12,Pending
+60,Computer Vision,ConvNeXt: A ConvNet for the 2020s,https://arxiv.org/abs/2201.03545,Modernize CNN architecture with ConvNeXt,10,Pending
+61,DSA,Wide & Deep Learning for Recommender Systems,https://arxiv.org/abs/1606.07792,Implement Wide & Deep model,8,Pending
+62,Deep Learning,EfficientDet: Scalable and Efficient Object Detection,https://arxiv.org/abs/1911.09070,Implement EfficientDet architecture,12,Pending
+63,GenAI,PaLM: Scaling Language Modeling with Pathways,https://arxiv.org/abs/2204.02311,Study large language model scaling laws,10,Pending
+64,MLOps,AutoML for Production Systems,https://arxiv.org/abs/1906.02287,Build automated ML pipeline,12,Pending
+65,NLP,Longformer: The Long-Document Transformer,https://arxiv.org/abs/2004.05150,Handle long sequences with Longformer,10,Pending
+66,Computer Vision,DINO: Emerging Properties in Self-Supervised Vision Transformers,https://arxiv.org/abs/2104.14294,Implement self-supervised ViT training,12,Pending
+67,DSA,Graph Neural Networks for Recommendation,https://arxiv.org/abs/1809.07679,Build GNN-based recommender system,10,Pending
+68,Deep Learning,RegNet: Designing Network Design Spaces,https://arxiv.org/abs/2003.13678,Design efficient CNN architectures,8,Pending
+69,GenAI,Make-A-Scene: Scene-Based Text-to-Image Generation,https://arxiv.org/abs/2203.13131,Build controllable image generation,14,Pending
+70,MLOps,Continuous Integration for Machine Learning,https://arxiv.org/abs/2006.07491,Set up CI/CD for ML experiments,8,Pending
+71,NLP,Switch Transformer: Scaling to Trillion Parameter Models,https://arxiv.org/abs/2101.03961,Implement sparse expert models,14,Pending
+72,Computer Vision,BEiT: BERT Pre-Training of Image Transformers,https://arxiv.org/abs/2106.08254,Pre-train vision transformer with masking,12,Pending
+73,DSA,Neural Factorization Machines,https://arxiv.org/abs/1708.05027,Implement NFM for feature interactions,6,Pending
+74,Deep Learning,Knowledge Distillation,https://arxiv.org/abs/1503.02531,Compress large models using distillation,8,Pending
+75,GenAI,Flamingo: Few-Shot Learning via Prompting,https://arxiv.org/abs/2204.14198,Build few-shot multimodal model,16,Pending
+76,MLOps,ML Model Governance and Compliance,https://arxiv.org/abs/2006.05778,Implement model governance framework,10,Pending
+77,NLP,PaLM 2: Technical Report,https://arxiv.org/abs/2305.10403,Study advanced LLM techniques,12,Pending
+78,Computer Vision,Segment Anything Model (SAM),https://arxiv.org/abs/2304.02643,Implement universal segmentation model,14,Pending
+79,DSA,AutoInt: Automatic Feature Interaction Learning,https://arxiv.org/abs/1810.11921,Implement automatic feature interaction,8,Pending
+80,Deep Learning,Mixture of Experts,https://arxiv.org/abs/1701.06538,Implement MoE architecture,10,Pending
+81,GenAI,Stable Diffusion: High-Resolution Image Synthesis,https://arxiv.org/abs/2112.10752,Implement latent diffusion model,16,Pending
+82,MLOps,Edge AI and Model Deployment,https://arxiv.org/abs/1908.00080,Deploy models on edge devices,12,Pending
+83,NLP,ChatGPT: Optimizing Language Models for Dialogue,https://arxiv.org/abs/2203.02155,Build conversational AI system,14,Pending
+84,Computer Vision,DINOv2: Learning Robust Visual Features,https://arxiv.org/abs/2304.07193,Implement self-supervised visual features,12,Pending
+85,DSA,DeepFM: A Factorization-Machine based Neural Network,https://arxiv.org/abs/1703.04247,Build deep factorization machine,8,Pending
+86,Deep Learning,Transformer Optimization Techniques,https://arxiv.org/abs/2002.04745,Optimize transformer training,10,Pending
+87,GenAI,InstructGPT: Training language models to follow instructions,https://arxiv.org/abs/2203.02155,Implement instruction-following model,14,Pending
+88,MLOps,Federated Learning for Production,https://arxiv.org/abs/1912.04977,Build federated learning system,16,Pending
+89,NLP,LLaMA: Open and Efficient Foundation Language Models,https://arxiv.org/abs/2302.13971,Study efficient LLM architectures,12,Pending
+90,Computer Vision,Florence: A New Foundation Model for Computer Vision,https://arxiv.org/abs/2111.11432,Build unified vision model,14,Pending
+91,DSA,Graph Convolutional Networks,https://arxiv.org/abs/1609.02907,Implement GCN for node classification,8,Pending
+92,Deep Learning,Neural ODEs: Continuous Depth Models,https://arxiv.org/abs/1806.07366,Implement neural ordinary differential equations,12,Pending
+93,GenAI,GPT-4: Technical Report,https://arxiv.org/abs/2303.08774,Study multimodal language models,14,Pending
+94,MLOps,ML Infrastructure at Scale,https://arxiv.org/abs/2209.07663,Design scalable ML infrastructure,16,Pending
+95,NLP,Alpaca: A Strong Replicable Instruction-Following Model,https://arxiv.org/abs/2303.16199,Fine-tune LLM for instruction following,12,Pending
+96,Computer Vision,Grounding DINO: Open Vocabulary Object Detection,https://arxiv.org/abs/2303.05499,Implement open vocabulary detection,14,Pending
+97,DSA,TabNet: Attentive Interpretable Tabular Learning,https://arxiv.org/abs/1908.07442,Build interpretable tabular model,8,Pending
+98,Deep Learning,Meta-Learning: Learning to Learn Fast,https://arxiv.org/abs/1703.03400,Implement model-agnostic meta-learning,12,Pending
+99,GenAI,MidJourney-style Text-to-Image Generation,https://arxiv.org/abs/2204.06125,Build artistic image generation,16,Pending
+100,MLOps,Real-time ML Model Serving,https://arxiv.org/abs/2010.11382,Build real-time inference system,12,Pending
+101,NLP,Vicuna: An Open-Source Chatbot,https://arxiv.org/abs/2306.05685,Build open-source conversational AI,14,Pending
+102,Computer Vision,SAM: Segment Anything in Medical Imaging,https://arxiv.org/abs/2304.12306,Apply SAM to medical image segmentation,12,Pending
+103,DSA,Neural Collaborative Filtering with Side Information,https://arxiv.org/abs/1708.05031,Enhance NCF with additional features,8,Pending
+104,Deep Learning,Vision-Language Pre-training,https://arxiv.org/abs/1908.03557,Pre-train multimodal model,14,Pending
+105,GenAI,Code Generation with Large Language Models,https://arxiv.org/abs/2107.03374,Build code generation system,16,Pending
+106,MLOps,ML Observability and Debugging,https://arxiv.org/abs/2006.07491,Build ML debugging tools,10,Pending
+107,NLP,Code Llama: Open Foundation Models for Code,https://arxiv.org/abs/2308.12950,Fine-tune LLM for code generation,14,Pending
+108,Computer Vision,Depth Anything: Unleashing the Power of Large-Scale Unlabeled Data,https://arxiv.org/abs/2401.10891,Build universal depth estimation,12,Pending
+109,DSA,Multi-Task Learning in Deep Networks,https://arxiv.org/abs/1706.05098,Implement multi-task learning framework,10,Pending
+110,Deep Learning,Transformer Compression Techniques,https://arxiv.org/abs/2002.11985,Compress transformer models,10,Pending
+111,GenAI,Multimodal Large Language Models,https://arxiv.org/abs/2304.13712,Build multimodal conversational AI,18,Pending
+112,MLOps,MLOps Maturity Assessment,https://arxiv.org/abs/2203.06452,Assess and improve MLOps practices,8,Pending
+113,NLP,Retrieval-Augmented Generation (RAG),https://arxiv.org/abs/2005.11401,Build RAG system for QA,12,Pending
+114,Computer Vision,ControlNet: Adding Conditional Control to Text-to-Image Diffusion,https://arxiv.org/abs/2302.05543,Implement controllable image generation,16,Pending
+115,DSA,Deep Interest Network for CTR Prediction,https://arxiv.org/abs/1706.06978,Build attention-based CTR model,8,Pending
+116,Deep Learning,Normalization Techniques Comparison,https://arxiv.org/abs/1803.08494,Compare different normalization methods,6,Pending
+117,GenAI,LangChain for LLM Applications,https://arxiv.org/abs/2308.04014,Build LLM application framework,14,Pending
+118,MLOps,Green AI and Sustainable ML,https://arxiv.org/abs/1907.10597,Optimize ML for energy efficiency,10,Pending
+119,NLP,Open Assistant: Open Source ChatGPT Alternative,https://arxiv.org/abs/2304.07327,Build open-source assistant,16,Pending
+120,Computer Vision,DreamBooth: Fine Tuning Text-to-Image Diffusion Models,https://arxiv.org/abs/2208.12242,Personalize text-to-image generation,14,Pending
+121,DSA,Graph Attention Networks,https://arxiv.org/abs/1710.10903,Implement attention mechanism for graphs,8,Pending
+122,Deep Learning,Neural Architecture Search Optimization,https://arxiv.org/abs/1807.11626,Optimize NAS algorithms,12,Pending
+123,GenAI,Multi-Agent Systems with LLMs,https://arxiv.org/abs/2308.00352,Build multi-agent AI system,18,Pending
+124,MLOps,Continuous Learning and Model Updates,https://arxiv.org/abs/2001.09700,Implement continuous learning pipeline,14,Pending
+125,NLP,Constitutional AI and RLHF,https://arxiv.org/abs/2212.08073,Implement RLHF for model alignment,16,Pending
+126,Computer Vision,Zero-Shot Learning with CLIP,https://arxiv.org/abs/2103.00020,Build zero-shot classification system,12,Pending
+127,DSA,Temporal Graph Networks,https://arxiv.org/abs/2006.10637,Implement dynamic graph learning,10,Pending
+128,Deep Learning,Self-Supervised Learning Survey,https://arxiv.org/abs/1902.06162,Compare self-supervised approaches,8,Pending
+129,GenAI,LLM Fine-tuning Strategies,https://arxiv.org/abs/2106.09685,Compare different fine-tuning methods,14,Pending
+130,MLOps,Model Interpretability in Production,https://arxiv.org/abs/1606.03490,Build interpretable ML system,12,Pending
+131,NLP,Prompt Engineering Techniques,https://arxiv.org/abs/2107.13586,Master advanced prompting strategies,10,Pending
+132,Computer Vision,NeRF: Neural Radiance Fields,https://arxiv.org/abs/2003.08934,Implement 3D scene representation,16,Pending
+133,DSA,Reinforcement Learning for Recommendations,https://arxiv.org/abs/1801.00209,Build RL-based recommender system,12,Pending
+134,Deep Learning,Efficient Training Techniques,https://arxiv.org/abs/2010.11929,Optimize training efficiency,10,Pending
+135,GenAI,AI Safety and Alignment,https://arxiv.org/abs/2209.00626,Study AI safety techniques,12,Pending
+136,MLOps,Multi-Cloud ML Deployment,https://arxiv.org/abs/2108.13606,Deploy across multiple cloud providers,16,Pending
+137,NLP,Emergent Capabilities in Large Models,https://arxiv.org/abs/2206.07682,Study scaling law phenomena,10,Pending
+138,Computer Vision,Diffusion Models for Video Generation,https://arxiv.org/abs/2204.03458,Implement video diffusion model,18,Pending
+139,DSA,Automated Feature Engineering,https://arxiv.org/abs/1807.00199,Build automatic feature engineering,10,Pending
+140,Deep Learning,Continual Learning Strategies,https://arxiv.org/abs/1909.08383,Prevent catastrophic forgetting,12,Pending
+141,GenAI,Multimodal Chain-of-Thought Reasoning,https://arxiv.org/abs/2302.00923,Build reasoning AI system,16,Pending
+142,MLOps,DataOps and ML Data Management,https://arxiv.org/abs/2103.14749,Implement data versioning system,12,Pending
+143,NLP,Large Language Model Evaluation,https://arxiv.org/abs/2307.03109,Build comprehensive LLM evaluation,14,Pending
+144,Computer Vision,Real-Time Object Tracking,https://arxiv.org/abs/1602.00763,Implement multi-object tracking,14,Pending
+145,DSA,Causal Machine Learning,https://arxiv.org/abs/2002.02770,Implement causal inference methods,12,Pending
+146,Deep Learning,Neural Network Pruning,https://arxiv.org/abs/1803.03635,Compress models via pruning,8,Pending
+147,GenAI,AI Agent Frameworks,https://arxiv.org/abs/2308.11432,Build autonomous AI agent,18,Pending
+148,MLOps,End-to-End ML Project Portfolio,https://arxiv.org/abs/2209.09125,Complete full-stack ML project,20,Pending
+149,Integration,Capstone Project Planning,Self-designed,Plan final portfolio project,8,Pending
+150,Portfolio,Final Project Presentation,Self-designed,Present complete 150-day journey,12,Pending
